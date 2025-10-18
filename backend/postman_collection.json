@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "Onebox-Backend Postman",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Classify Email",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\": \"Interview shortlisting\", \"body\": \"We shortlisted your resume\", \"from\": \"hr@example.com\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/classify",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "classify"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/search?q=interview",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "interview"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
